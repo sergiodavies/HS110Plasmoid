@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Sergio Davies",
+                "Email": "sergio.davies@gmail.com"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Switch, time and monitor TP-Link HS110 / HS100 smart plugs on the local network",
+        "Icon": "preferences-system-power-management",
+        "Id": "io.github.sergiodavies.hs110plugs",
+        "License": "CC-BY-NC-SA-4.0",
+        "Name": "HS110 Smart Plugs",
+        "Version": "1.0.0",
+        "Website": "https://github.com/sergiodavies/HS110Plasmoid",
+        "BugReportUrl": "https://github.com/sergiodavies/HS110Plasmoid/issues"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
